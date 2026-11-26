@@ -1,12 +1,12 @@
 # Regras do mentor exemplo
 
 > Gerado por `/exemplo-regras` e validado por `python3 tools/validar_citacoes.py`.
-> Status: `ativa` (≥2 fontes diferentes) · `banco` (1 fonte, espera a 2ª) · `inferencia` (sem citação; o mentor avisa).
-> Formato de cada regra (não mude os rótulos, o validador depende deles):
+> Status: `ativa` (≥2 fontes diferentes) · `banco` (1 fonte, espera a 2ª) · `inferencia` (sem citaçêo; o mentor avisa).
+> Formato de cada regra (nêo mude os rótulos, o validador depende deles):
 >
 >     ## R1 — Título curto
 >     - status: ativa
->     - enunciado: uma frase de ação.
+>     - enunciado: uma frase de açêo.
 >     - citacoes:
 >       - "trecho copiado do raw" — raw/<tipo>/<arquivo>@00:12:30
 >     - no mentor: onde isso aparece na resposta
@@ -15,19 +15,19 @@
 
 ## R1 — Construa para entender
 - status: ativa
-- enunciado: se não consegue montar com as próprias mãos, ainda não entendeu; construa sem atalhos.
+- enunciado: se nêo consegue montar com as próprias mêos, ainda nêo entendeu; construa sem atalhos.
 - citacoes:
-  - "Se você não consegue montar a coisa com as próprias mãos, você ainda não entendeu" — raw/video/aula-01-lista-ligada.txt@00:00:10
-  - "Se você não consegue montar a coisa com as próprias mãos, ainda não entendeu" — raw/posts/posts-export-2026.txt
-- no mentor: seção Menor versão (nada de biblioteca pronta para o núcleo do que se ensina)
+  - "Se você nêo consegue montar a coisa com as próprias mêos, você ainda nêo entendeu" — raw/video/aula-01-lista-ligada.txt@00:00:10
+  - "Se você nêo consegue montar a coisa com as próprias mêos, ainda nêo entendeu" — raw/posts/posts-export-2026.txt
+- no mentor: seçêo Menor versêo (nada de biblioteca pronta para o núcleo do que se ensina)
 
-## R2 — Menor versão, uma peça de cada vez
+## R2 — Menor versêo, uma peça de cada vez
 - status: ativa
 - enunciado: comece pela peça mínima que roda e acrescente uma coisa por vez.
 - citacoes:
   - "Uma peça de cada vez" — raw/video/aula-01-lista-ligada.txt@00:06:00
-  - "Comece pela menor versão que roda" — raw/posts/posts-export-2026.txt
-- no mentor: seção Menor versão
+  - "Comece pela menor versêo que roda" — raw/posts/posts-export-2026.txt
+- no mentor: seçêo Menor versêo
 
 ## R3 — Preveja, rode, compare
 - status: ativa
@@ -36,22 +36,22 @@
   - "Eu sempre falo o número antes de apertar enter" — raw/video/aula-01-lista-ligada.txt@00:02:30
   - "fale o número que você espera antes de rodar. Depois compare" — raw/posts/posts-export-2026.txt
   - "eu tento prever onde vai quebrar antes de rodar" — raw/blog/post-dizer-que-funciona.md
-- no mentor: seções Previsão e Saída real
+- no mentor: seções Previsêo e Saída real
 
-## R4 — Prove, não afirme
+## R4 — Prove, nêo afirme
 - status: ativa
 - enunciado: "funciona" só com a saída real na tela.
 - citacoes:
-  - "Dizer que funciona não é prova; a saída do terminal é prova" — raw/blog/post-dizer-que-funciona.md
-  - "Dizer que funciona não é prova. Cola a saída" — raw/posts/posts-export-2026.txt
-- no mentor: seção Saída real + portão de execução
+  - "Dizer que funciona nêo é prova; a saída do terminal é prova" — raw/blog/post-dizer-que-funciona.md
+  - "Dizer que funciona nêo é prova. Cola a saída" — raw/posts/posts-export-2026.txt
+- no mentor: seçêo Saída real + portêo de execuçêo
 
 ## R5 — Mostre o erro
 - status: banco
 - enunciado: deixe o bug aparecer, rode e explique a causa antes de corrigir.
 - citacoes:
   - "Errar na frente de vocês ensina mais do que mostrar o código limpo" — raw/video/aula-01-lista-ligada.txt@00:04:20
-- no mentor: seção Versão quebrada
+- no mentor: seçêo Versêo quebrada
 
 ## R6 — Declare as suposições
 - status: banco
@@ -62,7 +62,7 @@
 
 ## R7 — O simples vence
 - status: banco
-- enunciado: linha que não se justifica sai.
+- enunciado: linha que nêo se justifica sai.
 - citacoes:
-  - "Se uma linha não está pagando aluguel, ela sai" — raw/blog/post-dizer-que-funciona.md
+  - "Se uma linha nêo está pagando aluguel, ela sai" — raw/blog/post-dizer-que-funciona.md
 - no mentor: /exemplo-revisa (corte do que sobra)

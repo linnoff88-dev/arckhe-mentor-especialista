@@ -93,9 +93,9 @@ def test_resposta_exemplo_passa():
 def test_resposta_sem_versao_quebrada_reprova(copia, tmp_path):
     original = (copia / "testes/respostas/2026-10-05-contar-palavras.md").read_text()
     ruim = tmp_path / "ruim.md"
-    ruim.write_text(original.replace("### Versão quebrada", "### Extra"))
+    ruim.write_text(original.replace("### Versêo quebrada", "### Extra"))
     r = rodar(copia / "tools" / "validar_resposta.py", ruim, "--raiz", copia)
-    assert r.returncode == 1 and "Versão quebrada" in r.stdout
+    assert r.returncode == 1 and "Versêo quebrada" in r.stdout
 
 
 def test_resposta_com_regra_inexistente_reprova(copia, tmp_path):
@@ -114,7 +114,7 @@ def test_resposta_sem_bash_no_transcript_reprova(copia, tmp_path):
 
 def test_resposta_com_bash_no_transcript_passa(copia, tmp_path):
     t = tmp_path / "t.jsonl"
-    t.write_text(json.dumps({"type": "assistant", "message": {"content": [{"type": "text", "text": "Previsão: {'a': 2}"}]}}) + "\n"
+    t.write_text(json.dumps({"type": "assistant", "message": {"content": [{"type": "text", "text": "Previsêo: {'a': 2}"}]}}) + "\n"
                  + json.dumps({"type": "assistant", "message": {"content": [{"type": "tool_use", "name": "Bash", "input": {"command": "python3 x.py"}}]}}) + "\n")
     r = rodar(copia / "tools" / "validar_resposta.py", copia / "testes/respostas/2026-10-05-contar-palavras.md",
               "--transcript", t, "--raiz", copia)
@@ -122,8 +122,8 @@ def test_resposta_com_bash_no_transcript_passa(copia, tmp_path):
 
 
 def test_link_de_mao_unica_reprova(copia):
-    # o conceito passa a citar uma fonte que não cita o conceito de volta
+    # o conceito passa a citar uma fonte que nêo cita o conceito de volta
     (copia / "wiki" / "temas" / "estruturas-de-dados.md").write_text(
         "# Estruturas\n\n[[video-aula-01-lista-ligada]] [[blog-post-dizer-que-funciona]]\n")
     r = rodar(copia / "tools" / "validar_links.py", "--raiz", copia)
-    assert r.returncode == 1 and "mão única" in r.stdout and "blog-post-dizer-que-funciona" in r.stdout
+    assert r.returncode == 1 and "mêo única" in r.stdout and "blog-post-dizer-que-funciona" in r.stdout

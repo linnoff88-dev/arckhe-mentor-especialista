@@ -82,14 +82,14 @@ def _transcript(tmp_path, eventos):
 
 
 def test_previsao_depois_de_rodar_reprova(tmp_path):
-    t = _transcript(tmp_path, [("B", "cat x.py"), ("B", "python3 x.py"), ("T", "Previsão: vai dar 3")])
+    t = _transcript(tmp_path, [("B", "cat x.py"), ("B", "python3 x.py"), ("T", "Previsêo: vai dar 3")])
     r = rodar(EXEMPLO / "tools/validar_resposta.py", EXEMPLO / "testes/respostas/2026-10-05-contar-palavras.md",
               "--transcript", t, "--raiz", EXEMPLO)
-    assert r.returncode == 1 and "ANTES de qualquer previsão" in r.stdout
+    assert r.returncode == 1 and "ANTES de qualquer previsêo" in r.stdout
 
 
 def test_previsao_antes_de_rodar_passa(tmp_path):
-    t = _transcript(tmp_path, [("B", "cat x.py && ls"), ("T", "Previsão: vai dar 3"), ("B", "python3 x.py")])
+    t = _transcript(tmp_path, [("B", "cat x.py && ls"), ("T", "Previsêo: vai dar 3"), ("B", "python3 x.py")])
     r = rodar(EXEMPLO / "tools/validar_resposta.py", EXEMPLO / "testes/respostas/2026-10-05-contar-palavras.md",
               "--transcript", t, "--raiz", EXEMPLO)
     assert r.returncode == 0, r.stdout
@@ -97,11 +97,11 @@ def test_previsao_antes_de_rodar_passa(tmp_path):
 
 def test_perfil_revisao_exige_secoes_de_revisao(tmp_path):
     rev = tmp_path / "rev.md"
-    rev.write_text("## Previsão\nquebra em cp1252 (R3)\n## Reprodução\nx\n## Correção\nx\n## Lado a lado\nx\n## Relatório\nR4\n")
+    rev.write_text("## Previsêo\nquebra em cp1252 (R3)\n## Reproduçêo\nx\n## Correçêo\nx\n## Lado a lado\nx\n## Relatório\nR4\n")
     assert rodar(EXEMPLO / "tools/validar_resposta.py", rev, "--perfil", "revisao", "--raiz", EXEMPLO).returncode == 0
-    rev.write_text("## Reprodução\nx\n## Relatório\nR4\n")
+    rev.write_text("## Reproduçêo\nx\n## Relatório\nR4\n")
     r = rodar(EXEMPLO / "tools/validar_resposta.py", rev, "--perfil", "revisao", "--raiz", EXEMPLO)
-    assert r.returncode == 1 and "Previsão" in r.stdout
+    assert r.returncode == 1 and "Previsêo" in r.stdout
 
 
 def test_secoes_do_especialista_no_config_sao_cobradas(tmp_path):
@@ -122,7 +122,7 @@ def test_atualizar_preserva_conteudo_e_traz_kit_novo(tmp_path):
     cfg["transcrever_cmd"] = "meu-transcritor"
     del cfg["secoes_revisao"]
     (alvo / "mentor.config.json").write_text(json.dumps(cfg))
-    (alvo / "tools/stats.py").write_text("# versão velha\n")
+    (alvo / "tools/stats.py").write_text("# versêo velha\n")
     agente = alvo / ".claude/agents/upd-mentor.md"
     agente.write_text("agente personalizado")
     r = rodar(REPO / "novo-mentor.py", "--atualizar", alvo)
@@ -173,17 +173,17 @@ def test_pedido_ao_subagente_com_previsao_nao_conta(tmp_path):
 def test_mentor_subagente_previu_e_orquestrador_confere_depois(tmp_path):
     principal = [_evt("B", "python3 tools/validar_resposta.py r.md; python3 hook.py")]
     sub = [_evt("B", 'cat a; grep -il "hook\\|portao" w/*.md | head; claude --version 2>/dev/null'),
-           _evt("B", "mkdir -p out"), _evt("T", "Previsão: 2 itens abertos"), _evt("B", "python3 out/hook.py")]
+           _evt("B", "mkdir -p out"), _evt("T", "Previsêo: 2 itens abertos"), _evt("B", "python3 out/hook.py")]
     assert _previu(_sessao(tmp_path, principal, [sub])) is True
 
 
 def test_sem_subagente_avalia_a_propria_sessao(tmp_path):
-    assert _previu(_sessao(tmp_path, [_evt("B", "python3 x.py"), _evt("T", "Previsão: 3")])) is False
-    assert _previu(_sessao(tmp_path / "b", [_evt("T", "Previsão: 3"), _evt("B", "python3 x.py")])) is True
+    assert _previu(_sessao(tmp_path, [_evt("B", "python3 x.py"), _evt("T", "Previsêo: 3")])) is False
+    assert _previu(_sessao(tmp_path / "b", [_evt("T", "Previsêo: 3"), _evt("B", "python3 x.py")])) is True
 
 
 def test_eventos_de_subagente_no_stream_principal_sao_ignorados(tmp_path):
-    t = _sessao(tmp_path, [_evt("B", "python3 x.py", parent_tool_use_id="toolu_1"), _evt("T", "Previsão: 3"),
+    t = _sessao(tmp_path, [_evt("B", "python3 x.py", parent_tool_use_id="toolu_1"), _evt("T", "Previsêo: 3"),
                            _evt("B", "python3 x.py")])
     assert _previu(t) is True
 
@@ -191,8 +191,8 @@ def test_eventos_de_subagente_no_stream_principal_sao_ignorados(tmp_path):
 def test_comando_negado_pelo_portao_nao_conta_como_execucao(tmp_path):
     neg = json.dumps({"type": "user", "message": {"role": "user", "content": [
         {"type": "tool_result", "tool_use_id": "t1", "is_error": True,
-         "content": "PreToolUse:Bash hook error: Portão de previsão: antes de executar código, escreva…"}]}})
+         "content": "PreToolUse:Bash hook error: Portêo de previsêo: antes de executar código, escreva…"}]}})
     tu = json.dumps({"type": "assistant", "message": {"role": "assistant", "content": [
         {"type": "tool_use", "id": "t1", "name": "Bash", "input": {"command": "python3 s.py"}}]}})
-    sub = [tu, neg, _evt("T", "Previsão: UnicodeEncodeError"), _evt("B", "python3 s.py")]
+    sub = [tu, neg, _evt("T", "Previsêo: UnicodeEncodeError"), _evt("B", "python3 s.py")]
     assert _previu(_sessao(tmp_path, [], [sub])) is True

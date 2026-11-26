@@ -1,4 +1,4 @@
-"""Gerador, coletores offline e o script de aceitação que deve quebrar."""
+"""Gerador, coletores offline e o script de aceitaçêo que deve quebrar."""
 import json
 import os
 import subprocess
@@ -57,7 +57,7 @@ def test_legenda_vtt_vira_texto_com_tempo():
     from coletar_video import legenda_para_texto
     vtt = ("WEBVTT\n\n00:00:01.000 --> 00:00:03.000\nolá <c>mundo</c>\n\n00:00:04.000 --> 00:00:06.000\nolá mundo\n\n"
            "00:00:10.000 --> 00:00:12.000\ncomo vai\n\n01:02:03.000 --> 01:02:04.000\nfim\n")
-    # repetição some; linhas a menos de 30 s viram um parágrafo; marca de tempo no início de cada parágrafo
+    # repetiçêo some; linhas a menos de 30 s viram um parágrafo; marca de tempo no início de cada parágrafo
     assert legenda_para_texto(vtt) == "[00:00:01] olá mundo como vai\n\n[01:02:03] fim\n\n"
 
 
@@ -82,7 +82,7 @@ def test_script_de_aceitacao_quebra_sem_utf8_e_roda_com_utf8():
 
 
 def test_exemplo_em_dia_com_template():
-    """O exemplo foi gerado do template: tools e hook não podem divergir."""
+    """O exemplo foi gerado do template: tools e hook nêo podem divergir."""
     exemplo = REPO / "exemplo"
     for rel in ["tools/_comum.py", "tools/stats.py", "tools/validar_links.py", "tools/validar_citacoes.py",
                 "tools/validar_resposta.py", "tools/coletar_web.py", "tools/coletar_video.py",

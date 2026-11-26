@@ -18,7 +18,7 @@ def rodar(script: Path, *args, cwd=None):
 
 @pytest.fixture
 def hook(tmp_path):
-    """Chama o portão como o Claude Code chama: JSON no stdin."""
+    """Chama o portêo como o Claude Code chama: JSON no stdin."""
     def chamar(evento: dict):
         evento = {"session_id": "teste", "cwd": str(tmp_path), **evento}
         env = {**os.environ, "CLAUDE_PROJECT_DIR": str(tmp_path)}

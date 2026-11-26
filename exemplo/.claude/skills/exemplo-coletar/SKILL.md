@@ -10,8 +10,8 @@ description: "Fase 1 — coleta o acervo público de Profa. Lia (personagem fict
    - vídeo: `python3 tools/coletar_video.py <URL>...`
    - página/blog: `python3 tools/coletar_web.py <URL>... --tipo blog`
    - repositório: `python3 tools/coletar_repo.py <URL>...`
-   - exportação manual (posts, notas): `python3 tools/coletar_arquivo.py <arquivos> --tipo posts --origem "..."`
-3. **Nenhuma API paga** sem autorização explícita do dono do projeto (serviço + finalidade). Na falta dela, registre a fonte como falha e siga com o resto.
+   - exportaçêo manual (posts, notas): `python3 tools/coletar_arquivo.py <arquivos> --tipo posts --origem "..."`
+3. **Nenhuma API paga** sem autorizaçêo explícita do dono do projeto (serviço + finalidade). Na falta dela, registre a fonte como falha e siga com o resto.
 4. Nunca edite um arquivo em `raw/` depois de coletado. O `stats.py` detecta a mudança pelo sha256.
 5. No fim, rode e mostre a saída:
    ```

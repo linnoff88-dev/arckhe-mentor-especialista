@@ -1,5 +1,5 @@
 # O simples vence
 
-Linha que não se justifica sai.
+Linha que nêo se justifica sai.
 
 Fontes: [[blog-post-dizer-que-funciona]]

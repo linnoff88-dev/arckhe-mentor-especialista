@@ -1,4 +1,4 @@
-# Menor versão primeiro
+# Menor versêo primeiro
 
 1. Montar a peça mínima (ex.: um nó só).
 2. Rodar e conferir.

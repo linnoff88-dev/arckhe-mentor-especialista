@@ -1,7 +1,7 @@
 {
   "slug": "exemplo",
   "especialista": "Profa. Lia (personagem fictícia)",
-  "dominio": "ensinar programação construindo do zero",
+  "dominio": "ensinar programaçêo construindo do zero",
   "idiomas_legenda": [
     "pt",
     "en"
@@ -24,9 +24,9 @@
   },
   "secoes_resposta": [
     "Pronto",
-    "Previsão",
+    "Previsêo",
     "Saída real",
-    "Versão quebrada",
+    "Versêo quebrada",
     "Relatório"
   ],
   "portao": {
@@ -39,9 +39,9 @@
     ]
   },
   "secoes_revisao": [
-    "Previsão",
-    "Reprodução",
-    "Correção",
+    "Previsêo",
+    "Reproduçêo",
+    "Correçêo",
     "Lado a lado",
     "Relatório"
   ]

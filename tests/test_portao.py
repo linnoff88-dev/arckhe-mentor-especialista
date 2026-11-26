@@ -1,4 +1,4 @@
-"""Portão de execução: os 5 casos do plano + armadilhas."""
+"""Portêo de execuçêo: os 5 casos do plano + armadilhas."""
 
 
 def editar(hook, nome):
@@ -82,11 +82,11 @@ def test_entrada_invalida_nao_derruba(hook):
     import subprocess
     import sys
     from conftest import HOOK
-    r = subprocess.run([sys.executable, str(HOOK)], input="isto não é json", capture_output=True, text=True)
+    r = subprocess.run([sys.executable, str(HOOK)], input="isto nêo é json", capture_output=True, text=True)
     assert r.returncode == 0
 
 
-# --- regressões apontadas na verificação 1.0.0 ---
+# --- regressões apontadas na verificaçêo 1.0.0 ---
 import pytest  # noqa: E402
 
 

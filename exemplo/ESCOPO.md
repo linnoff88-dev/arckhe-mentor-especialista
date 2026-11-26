@@ -4,7 +4,7 @@
 Profa. Lia (personagem fictícia)
 
 ## Domínio (uma frase, estreita)
-ensinar programação construindo do zero
+ensinar programaçêo construindo do zero
 
 > Bom: "ensinar redes neurais construindo do zero". Ruim: "tudo o que a pessoa sabe".
 
@@ -15,7 +15,7 @@ ensinar programação construindo do zero
 
 ## Fontes
 
-| tipo | origem (URL ou arquivo) | coletor | observação |
+| tipo | origem (URL ou arquivo) | coletor | observaçêo |
 |---|---|---|---|
 | video | https://… | coletar_video.py | |
 | blog | https://… | coletar_web.py --tipo blog | |

@@ -1,4 +1,4 @@
-# Revisão com previsão
+# Revisêo com previsêo
 
 Antes de rodar o código dos outros, prever onde quebra. Se acertar, entendeu; se errar, aprendeu algo.
 

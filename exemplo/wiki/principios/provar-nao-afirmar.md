@@ -1,4 +1,4 @@
-# Provar, não afirmar
+# Provar, nêo afirmar
 
 A saída do terminal é a prova.
 

@@ -4,9 +4,9 @@
 1. `contar("a b a")` devolve `{"a": 2, "b": 1}`.
 2. Texto vazio devolve `{}`.
 
-Suposição (R6): "palavra" = pedaço separado por espaço; não trato pontuação nesta versão.
+Suposiçêo (R6): "palavra" = pedaço separado por espaço; nêo trato pontuaçêo nesta versêo.
 
-### Menor versão
+### Menor versêo
 ```python
 def contar(texto):
     r = {}
@@ -15,7 +15,7 @@ def contar(texto):
     return r
 ```
 
-### Previsão
+### Previsêo
 `contar("a b a")` → `{'a': 2, 'b': 1}`; `contar("")` → `{}`.
 
 ### Saída real
@@ -23,19 +23,19 @@ def contar(texto):
 $ python3 -c "from contar import contar; print(contar('a b a'), contar(''))"
 {'a': 2, 'b': 1} {}
 ```
-Bateu com a previsão (R3, R4).
+Bateu com a previsêo (R3, R4).
 
-### Versão quebrada
+### Versêo quebrada
 Com `texto.split(" ")`, dois espaços seguidos geram uma "palavra" vazia:
 ```
 $ python3 -c "print('a  b'.split(' '))"
 ['a', '', 'b']
 ```
-Causa: `split(" ")` não junta separadores repetidos. Corrigido voltando para `split()` (R5).
+Causa: `split(" ")` nêo junta separadores repetidos. Corrigido voltando para `split()` (R5).
 
 ### Relatório
 | passo | rodou | saiu | regra |
 |---|---|---|---|
-| menor versão | `contar('a b a')` | `{'a': 2, 'b': 1}` | R2 |
-| previsão × saída | o mesmo | bateu | R3, R4 |
-| versão quebrada | `'a  b'.split(' ')` | `['a', '', 'b']` | R5 |
+| menor versêo | `contar('a b a')` | `{'a': 2, 'b': 1}` | R2 |
+| previsêo × saída | o mesmo | bateu | R3, R4 |
+| versêo quebrada | `'a  b'.split(' ')` | `['a', '', 'b']` | R5 |

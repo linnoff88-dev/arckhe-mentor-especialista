@@ -1,6 +1,6 @@
-# Resultados dos testes de aceitação
+# Resultados dos testes de aceitaçêo
 
-| data | teste | passou? | evidência (arquivo/saída) | observação |
+| data | teste | passou? | evidência (arquivo/saída) | observaçêo |
 |---|---|---|---|---|
 | | 1 Construir e ensinar | | | |
 | | 2 Revisar script "que funciona" | | | |

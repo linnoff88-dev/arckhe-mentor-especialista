@@ -15,7 +15,7 @@
 
 ## Fontes
 
-| tipo | origem (URL ou arquivo) | coletor | observação |
+| tipo | origem (URL ou arquivo) | coletor | observaçêo |
 |---|---|---|---|
 | video | https://… | coletar_video.py | |
 | blog | https://… | coletar_web.py --tipo blog | |

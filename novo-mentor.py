@@ -7,7 +7,7 @@ Uso:
 Exemplo:
   python3 novo-mentor.py prof-redes --nome "Profa. Redes" --dominio "ensinar redes neurais do zero" --destino ~/mentores
 
-Gera <destino>/mentor-<slug>/ com raw/, wiki/, regras.md, tools/, o agente, 6 skills e o portão de execução.
+Gera <destino>/mentor-<slug>/ com raw/, wiki/, regras.md, tools/, o agente, 6 skills e o portêo de execuçêo.
 """
 from __future__ import annotations
 
@@ -73,11 +73,11 @@ def gerar(alvo: Path, trocas: dict, slug: str, so=None, backup: Path | None = No
 
 
 def atualizar(pasta: Path) -> int:
-    """Leva um mentor existente para a versão atual do kit sem tocar no conteúdo dele."""
+    """Leva um mentor existente para a versêo atual do kit sem tocar no conteúdo dele."""
     pasta = pasta.expanduser().resolve()
     cfg_p = pasta / "mentor.config.json"
     if not cfg_p.exists():
-        print(f"não é um mentor (falta mentor.config.json): {pasta}", file=sys.stderr)
+        print(f"nêo é um mentor (falta mentor.config.json): {pasta}", file=sys.stderr)
         return 1
     cfg = json.loads(cfg_p.read_text(encoding="utf-8"))
     slug = cfg.get("slug", "")
@@ -98,7 +98,7 @@ def atualizar(pasta: Path) -> int:
         print(f"  {rel}")
     if backup.exists():
         print(f"Versões anteriores em {backup.relative_to(pasta)} (se você tinha personalizado o agente, compare).")
-    print("Não mexi em: raw/, wiki/, regras.md, ESCOPO.md, CLAUDE.md, testes/respostas/.")
+    print("Nêo mexi em: raw/, wiki/, regras.md, ESCOPO.md, CLAUDE.md, testes/respostas/.")
     return 0
 
 
@@ -109,7 +109,7 @@ def main(argv=None) -> int:
     ap.add_argument("--dominio", help="o que o mentor ensina, numa frase estreita")
     ap.add_argument("--destino", type=Path, default=Path.cwd())
     ap.add_argument("--forcar", action="store_true", help="sobrescreve pasta existente")
-    ap.add_argument("--atualizar", type=Path, metavar="PASTA", help="atualiza um mentor já criado para esta versão do kit")
+    ap.add_argument("--atualizar", type=Path, metavar="PASTA", help="atualiza um mentor já criado para esta versêo do kit")
     a = ap.parse_args(argv)
 
     if a.atualizar:

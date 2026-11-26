@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mentor-Especialista — o método de um especialista virando seu mentor no Claude Code</title>
-<meta name="description" content="Kit aberto para transformar o método de um especialista num mentor no Claude Code: acervo, wiki, regras com citação, agente, skills e portão de execução.">
+<meta name="description" content="Kit aberto para transformar o método de um especialista num mentor no Claude Code: acervo, wiki, regras com citaçêo, agente, skills e portêo de execuçêo.">
 <link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/mentor-especialista/guia/">
 <link rel="alternate" hreflang="en" href="https://inematds.github.io/mentor-especialista/guia/en/">
 <link rel="alternate" hreflang="es" href="https://inematds.github.io/mentor-especialista/guia/es/">
@@ -136,43 +136,43 @@
 
 <section id="oque"><div class="wrap">
   <span class="chip">O que é</span>
-  <h2>Um mentor que copia o método, não a pessoa</h2>
+  <h2>Um mentor que copia o método, nêo a pessoa</h2>
   <p class="sub">Quando você pede a uma IA para explicar algo, ela costuma explicar demais, parecer certa sem estar, supor coisas sem avisar e responder no genérico. Este kit monta um mentor que ensina do jeito de alguém que você admira, com prova para cada passo.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="As seis peças do kit: acervo, wiki, regras com prova, agente mentor, portão de execução e ingestão contínua" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="As seis peças do kit: acervo, wiki, regras com prova, agente mentor, portêo de execuçêo e ingestêo contínua" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>📚 Conhecimento real, organizado</h3><p>Tudo o que o especialista publicou (vídeos, textos, repositórios, posts) vira uma wiki interligada que a IA consulta sem se perder no palheiro.</p></div>
-    <div class="card"><h3>🔎 Regras com prova</h3><p>Cada regra de conduta tem um trecho copiado do acervo e o lugar exato de onde veio. Um script recusa citação inventada.</p></div>
-    <div class="card"><h3>▶️ Só fala depois de rodar</h3><p>O mentor segue um passo a passo fixo, e um portão automático não deixa o turno terminar se houve código escrito e não executado.</p></div>
+    <div class="card"><h3>🔎 Regras com prova</h3><p>Cada regra de conduta tem um trecho copiado do acervo e o lugar exato de onde veio. Um script recusa citaçêo inventada.</p></div>
+    <div class="card"><h3>▶️ Só fala depois de rodar</h3><p>O mentor segue um passo a passo fixo, e um portêo automático nêo deixa o turno terminar se houve código escrito e nêo executado.</p></div>
   </div>
 </div></section>
 
 <section id="fluxo"><div class="wrap">
   <span class="chip">Como funciona</span>
   <h2>Seis camadas, cada uma com prova de pronto</h2>
-  <p class="sub">Cada fase tem um comando que responde "terminou?" com exit 0 ou com o motivo da reprovação. Nada depende de a IA dizer que acabou.</p>
+  <p class="sub">Cada fase tem um comando que responde "terminou?" com exit 0 ou com o motivo da reprovaçêo. Nada depende de a IA dizer que acabou.</p>
   <div class="flow">
     <span>Acervo bruto</span><span class="arr">→</span>
     <span>Wiki compilada</span><span class="arr">→</span>
-    <span>Regras com citação</span><span class="arr">→</span>
+    <span>Regras com citaçêo</span><span class="arr">→</span>
     <span>Agente + skills</span><span class="arr">→</span>
-    <span>Portão de execução</span><span class="arr">→</span>
-    <span>Ingestão contínua</span>
+    <span>Portêo de execuçêo</span><span class="arr">→</span>
+    <span>Ingestêo contínua</span>
   </div>
   <div class="grid g3" style="margin-top:26px">
     <div class="card"><div class="num">1</div><h3>Acervo e wiki</h3><p><code>raw/</code> é somente leitura, com manifesto e hash de cada item. A wiki tem páginas de fontes, temas, princípios e métodos, além de <code>index</code>, <code>hot</code> e <code>log</code>.</p></div>
-    <div class="card"><div class="num">2</div><h3>Regras</h3><p><b>ativa</b> exige 2 fontes diferentes; <b>banco</b> espera a 2ª; <b>inferência</b> é avisada ao usuário. A comparação ignora caixa, acentos e pontuação.</p></div>
-    <div class="card"><div class="num">3</div><h3>O loop do mentor</h3><p>Pronto → Menor versão → Previsão → Saída real → Versão quebrada → Relatório com a regra que guiou cada passo.</p></div>
+    <div class="card"><div class="num">2</div><h3>Regras</h3><p><b>ativa</b> exige 2 fontes diferentes; <b>banco</b> espera a 2ª; <b>inferência</b> é avisada ao usuário. A comparaçêo ignora caixa, acentos e pontuaçêo.</p></div>
+    <div class="card"><div class="num">3</div><h3>O loop do mentor</h3><p>Pronto → Menor versêo → Previsêo → Saída real → Versêo quebrada → Relatório com a regra que guiou cada passo.</p></div>
   </div>
 </div></section>
 
 <section id="pre"><div class="wrap">
   <span class="chip">Pré-requisitos</span>
   <h2>O que você precisa</h2>
-  <p class="sub">Os scripts usam só a biblioteca padrão do Python. Nada de API paga.</p>
+  <p class="sub">Os scripts usam só a biblioteca padrêo do Python. Nada de API paga.</p>
   <div class="grid g3">
     <div class="card"><h3>Python 3.10+ e git</h3><p>Para o gerador, os coletores e os validadores.</p><pre><span class="k">python3</span> --version
 <span class="k">git</span> --version</pre></div>
-    <div class="card"><h3>Claude Code</h3><p>Onde o agente, as skills e o portão rodam.</p><pre><span class="k">claude</span> --version</pre></div>
+    <div class="card"><h3>Claude Code</h3><p>Onde o agente, as skills e o portêo rodam.</p><pre><span class="k">claude</span> --version</pre></div>
     <div class="card"><h3>Opcionais</h3><p><code>yt-dlp</code> para legendas de vídeo e um transcritor local (Whisper, faster-whisper…) para vídeos sem legenda. <code>pytest</code> só para testar o kit.</p><pre><span class="k">yt-dlp</span> --version</pre></div>
   </div>
 </div></section>
@@ -193,7 +193,7 @@
 
   <div class="step"><div class="b">2</div><div>
     <h3>Crie o seu mentor</h3>
-    <p>Gera a pasta com o acervo, a wiki, as regras, os scripts, o agente, as 6 skills e o portão de execução.</p>
+    <p>Gera a pasta com o acervo, a wiki, as regras, os scripts, o agente, as 6 skills e o portêo de execuçêo.</p>
 <pre><span class="k">python3</span> novo-mentor.py prof-redes \
   --nome <span class="s">"Nome do especialista"</span> \
   --dominio <span class="s">"ensinar redes neurais construindo do zero"</span> \
@@ -202,7 +202,7 @@
 
   <div class="step"><div class="b">3</div><div>
     <h3>Defina o escopo e ajuste ao seu ambiente</h3>
-    <p>No <code>ESCOPO.md</code> vão as fontes. No <code>mentor.config.json</code> vão as metas de coleta, os idiomas de legenda e o seu transcritor (veja docs/ADAPTAR.md).</p>
+    <p>No <code>ESCOPO.md</code> vêo as fontes. No <code>mentor.config.json</code> vêo as metas de coleta, os idiomas de legenda e o seu transcritor (veja docs/ADAPTAR.md).</p>
 <pre><span class="k">cd</span> ~/mentores/mentor-prof-redes
 <span class="c"># no mentor.config.json, por exemplo:</span>
 <span class="s">"transcrever_cmd"</span>: <span class="s">"seu-transcritor --url {url} --out {saida}"</span></pre>
@@ -227,7 +227,7 @@
 
   <div class="step"><div class="b">6</div><div>
     <h3>Aprenda e revise com o mentor</h3>
-    <p>O <code>ensina</code> constrói junto com você e confere a resposta por fora. O <code>revisa</code> prevê onde quebra, reproduz e prova a versão enxuta lado a lado.</p>
+    <p>O <code>ensina</code> constrói junto com você e confere a resposta por fora. O <code>revisa</code> prevê onde quebra, reproduz e prova a versêo enxuta lado a lado.</p>
 <pre><span class="k">/prof-redes-ensina</span> me ensina a fazer um tokenizador BPE do zero
 <span class="k">/prof-redes-revisa</span> scripts/coleta.py
 <span class="k">python3</span> tools/validar_resposta.py testes/respostas/&lt;arquivo&gt;.md</pre>
@@ -241,8 +241,8 @@
   </div></div>
 
   <div class="step"><div class="b">8</div><div>
-    <h3>Rode os 3 testes de aceitação</h3>
-    <p>Construir e ensinar; revisar um script que "funciona" mas quebra sem UTF-8; ingerir uma fonte nova. Os resultados vão em <code>testes/aceitacao/RESULTADOS.md</code>.</p>
+    <h3>Rode os 3 testes de aceitaçêo</h3>
+    <p>Construir e ensinar; revisar um script que "funciona" mas quebra sem UTF-8; ingerir uma fonte nova. Os resultados vêo em <code>testes/aceitacao/RESULTADOS.md</code>.</p>
 <pre><span class="k">PYTHONIOENCODING</span>=cp1252 <span class="k">python3</span> testes/aceitacao/script_emoji.py
 <span class="c"># → UnicodeEncodeError: o mentor precisa prever isso antes de rodar</span></pre>
   </div></div>
@@ -251,7 +251,7 @@
 <section id="exemplos"><div class="wrap">
   <span class="chip">Exemplos</span>
   <h2>O que você vê na tela</h2>
-  <p class="sub">Saídas reais do exemplo que vem no kit, e o portão em ação.</p>
+  <p class="sub">Saídas reais do exemplo que vem no kit, e o portêo em açêo.</p>
   <div class="ex">
     <div class="card"><h3>Acervo dentro das metas</h3>
 <pre>tipo          itens   palavras   meta
@@ -265,37 +265,37 @@ OK: acervo dentro das metas</pre></div>
 <pre>7 regras (4 ativas), 12 citações encontradas, 0 faltando
 OK
 
-<span class="c"># com uma citação inventada:</span>
+<span class="c"># com uma citaçêo inventada:</span>
 7 regras (4 ativas), 11 citações encontradas, 1 faltando
 REPROVADO</pre></div>
-    <div class="card"><h3>Portão bloqueando</h3>
+    <div class="card"><h3>Portêo bloqueando</h3>
 <pre>{"decision": "block",
- "reason": "Você escreveu código e não rodou: calc.py.
+ "reason": "Você escreveu código e nêo rodou: calc.py.
   Rode cada um (ou os testes) e mostre a saída real
   antes de dizer que funciona."}</pre>
-      <p>Listar ou abrir o arquivo (<code>ls</code>, <code>cat</code>), <code>git commit</code> ou <code>py_compile</code> não contam como execução.</p></div>
+      <p>Listar ou abrir o arquivo (<code>ls</code>, <code>cat</code>), <code>git commit</code> ou <code>py_compile</code> nêo contam como execuçêo.</p></div>
     <div class="card"><h3>Relatório do mentor</h3>
 <pre>| passo            | rodou              | saiu               | regra  |
 |------------------|--------------------|--------------------|--------|
-| menor versão     | contar('a b a')    | {'a': 2, 'b': 1}   | R2     |
-| previsão × saída | o mesmo            | bateu              | R3, R4 |
-| versão quebrada  | 'a  b'.split(' ')  | ['a', '', 'b']     | R5     |</pre></div>
+| menor versêo     | contar('a b a')    | {'a': 2, 'b': 1}   | R2     |
+| previsêo × saída | o mesmo            | bateu              | R3, R4 |
+| versêo quebrada  | 'a  b'.split(' ')  | ['a', '', 'b']     | R5     |</pre></div>
   </div>
 </div></section>
 
 <section id="roadmap"><div class="wrap">
   <span class="chip">Roadmap</span>
   <h2>Onde o kit está e para onde vai</h2>
-  <p class="sub">A documentação completa está no repositório: plano da solução, plano de treinamento e guia de adaptação.</p>
-  <div class="phase"><div class="tag">1.0</div><div class="d"><strong>Kit publicado</strong><span>Gerador, 4 coletores, 4 validadores, agente, 6 skills, portão de execução, exemplo fictício e 81 testes automáticos.</span></div></div>
-  <div class="phase"><div class="tag">Piloto</div><div class="d"><strong>Primeiro mentor real — feito</strong><span>Mentor do Nei com 22 fontes e 189 mil palavras: 5 de 5 critérios e nota 8. As falhas que o piloto achou viraram os kits 1.2 e 1.3 (portão de previsão) (exemplo público em <a href="https://github.com/inematds/mentor-nei">inematds/mentor-nei</a>).</span></div></div>
-  <div class="phase"><div class="tag">Treino</div><div class="d"><strong>Trilha de formação</strong><span>6 módulos, 14 aulas curtas e um projeto final com rubrica de 10 pontos (docs/TREINAMENTO.md).</span></div></div>
+  <p class="sub">A documentaçêo completa está no repositório: plano da soluçêo, plano de treinamento e guia de adaptaçêo.</p>
+  <div class="phase"><div class="tag">1.0</div><div class="d"><strong>Kit publicado</strong><span>Gerador, 4 coletores, 4 validadores, agente, 6 skills, portêo de execuçêo, exemplo fictício e 81 testes automáticos.</span></div></div>
+  <div class="phase"><div class="tag">Piloto</div><div class="d"><strong>Primeiro mentor real — feito</strong><span>Mentor do Nei com 22 fontes e 189 mil palavras: 5 de 5 critérios e nota 8. As falhas que o piloto achou viraram os kits 1.2 e 1.3 (portêo de previsêo) (exemplo público em <a href="https://github.com/inematds/mentor-nei">inematds/mentor-nei</a>).</span></div></div>
+  <div class="phase"><div class="tag">Treino</div><div class="d"><strong>Trilha de formaçêo</strong><span>6 módulos, 14 aulas curtas e um projeto final com rubrica de 10 pontos (docs/TREINAMENTO.md).</span></div></div>
   <div class="phase"><div class="tag">Depois</div><div class="d"><strong>Conselho de mentores e outros agentes</strong><span>Vários especialistas consultados juntos, e o núcleo (acervo, wiki, regras) portado para Codex e outros agentes.</span></div></div>
 </div></section>
 
 <footer>
   <div class="wrap">
-    <div class="pill">Claude Code</div><div class="pill">Python (só biblioteca padrão)</div><div class="pill">MIT</div>
+    <div class="pill">Claude Code</div><div class="pill">Python (só biblioteca padrêo)</div><div class="pill">MIT</div>
     <p style="margin-top:18px">Mentor-Especialista · kit aberto da comunidade ·
       <a href="https://github.com/inematds/mentor-especialista">inematds/mentor-especialista</a> ·
       <a href="https://inema.club">INEMA.CLUB</a></p>
