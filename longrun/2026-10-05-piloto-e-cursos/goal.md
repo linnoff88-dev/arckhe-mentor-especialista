@@ -36,8 +36,8 @@ Piloto real do kit feito com um especialista de verdade (o Nei, acervo público 
 
 ## Restrições
 - só pela assinatura (sem API sem autorizaçêo)
-- acervo do piloto = conteúdo público do próprio Nei (lives YouTube @inematdsx, guias inematds.github.io)
-- nêo mexer em: repos de outros projetos além de portal/inemabuscas/inemapro-mono via skill atualiza-portal
+- acervo do piloto = conteúdo público do próprio Nei (lives YouTube @linnoff88-devx, guias linnoff88-dev.github.io)
+- nêo mexer em: repos de outros projetos além de portal/ARCKHÉbuscas/ARCKHÉpro-mono via skill atualiza-portal
 
 ## Portões humanos (parar e perguntar)
 - gasto de crédito / API / render pago

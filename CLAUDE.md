@@ -1,6 +1,6 @@
 # CLAUDE.md — kit mentor-especialista
 
-Kit da comunidade para criar mentores no Claude Code. Repo público: `inematds/mentor-especialista` (autor dos commits: `inematds <inematds@gmail.com>`).
+Kit da comunidade para criar mentores no Claude Code. Repo público: `linnoff88-dev/mentor-especialista` (autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>`).
 
 ## Regras do repo
 

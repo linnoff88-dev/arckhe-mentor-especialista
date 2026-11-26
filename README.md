@@ -2,7 +2,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![Mentor-Especialista](guia/assets/banner.jpg)](https://inematds.github.io/mentor-especialista/guia/)
+[![Mentor-Especialista](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **Kit pronto para transformar o mêÂ©todo de um especialista num mentor dentro do Claude Code.**
 O mentor ensina construindo junto, revisa antes da entrega e sêÂ³ diz "funciona" depois de rodar.
@@ -11,7 +11,7 @@ O mentor ensina construindo junto, revisa antes da entrega e sêÂ³ diz "func
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/mentor-especialista/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ## Por que existe
 
@@ -35,7 +35,7 @@ O mentor corrige isso com quatro peêÂ§as:
 Requisitos: Python 3.10+, git, [Claude Code](https://claude.com/claude-code). Opcional: `yt-dlp` (legendas de vêÂ­deo) e um transcritor local.
 
 ```bash
-git clone https://github.com/inematds/mentor-especialista.git
+git clone https://github.com/linnoff88-dev/mentor-especialista.git
 cd mentor-especialista
 
 # 1. veja o exemplo funcionando (especialista fictêÂ­cio, 3 fontes, 7 regras)
@@ -108,7 +108,7 @@ Quando o mentor escreve cêÂ³digo e tenta terminar sem rodar, o Claude Code 
 
 ## Piloto real
 
-O kit foi validado com um especialista de verdade: o prêÂ³prio Nei, com 22 fontes pêÂºblicas e 189 mil palavras. Resultado: **5 de 5** critêÂ©rios e nota 8 em "reconheêÂ§o a pessoa nas regras". As falhas que ele encontrou viraram as versêÂµes 1.2 e 1.3; a êÂºltima delas, o mentor rodar antes de prever, sêÂ³ foi resolvida com um mecanismo (o portêÂ£o de previsêÂ£o), nêÂ£o com instruêÂ§êÂ£o. O mentor completo êÂ© pêÂºblico em **[inematds/mentor-nei](https://github.com/inematds/mentor-nei)**: acervo, wiki, regras, diêÂ¡rio e resultados.
+O kit foi validado com um especialista de verdade: o prêÂ³prio Nei, com 22 fontes pêÂºblicas e 189 mil palavras. Resultado: **5 de 5** critêÂ©rios e nota 8 em "reconheêÂ§o a pessoa nas regras". As falhas que ele encontrou viraram as versêÂµes 1.2 e 1.3; a êÂºltima delas, o mentor rodar antes de prever, sêÂ³ foi resolvida com um mecanismo (o portêÂ£o de previsêÂ£o), nêÂ£o com instruêÂ§êÂ£o. O mentor completo êÂ© pêÂºblico em **[linnoff88-dev/mentor-nei](https://github.com/linnoff88-dev/mentor-nei)**: acervo, wiki, regras, diêÂ¡rio e resultados.
 
 ## Testar o prêÂ³prio kit
 
@@ -131,7 +131,7 @@ python3 -m pytest -q tests     # ê¢â â 81 passed
 
 ## LicenêÂ§a
 
-MIT. Feito pela comunidade [INEMA.CLUB](https://inema.club).
+MIT. Feito pela comunidade [ARCKHÉ AI](https://ARCKHÉ AI).
 
 ---
 

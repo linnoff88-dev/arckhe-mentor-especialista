@@ -1,8 +1,8 @@
 # Plano — piloto-e-cursos
 
 1. Piloto (mentor-nei)
-   1.1 gerar ~/projetos/mentor-nei, ESCOPO, config (transcritor inemavox)
-   1.2 coletar: lives com legenda (@inematdsx), guias inematds.github.io, textos do portal
+   1.1 gerar ~/projetos/mentor-nei, ESCOPO, config (transcritor ARCKHÉvox)
+   1.2 coletar: lives com legenda (@linnoff88-devx), guias linnoff88-dev.github.io, textos do portal
    1.3 rodar fases 2–3 por `claude -p` dentro do mentor (skills reais)
    1.4 provar portêo em sessêo real
    1.5 3 testes de aceitaçêo por `claude -p`; diário + placar
