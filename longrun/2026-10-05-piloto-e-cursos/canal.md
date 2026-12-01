@@ -23,7 +23,7 @@ Formato: `- AAAA-MM-DD HH:MM · fato|aprendizado|glossário|armadilha · texto`
 - validar_links.py nêo confere link nos dois sentidos (fonte↔conceito): 3 ligações de mêo única no mentor-nei passam com exit 0 (achado da trilha 3).
 
 ## 2026-10-05 17:15 — checkpoint de contexto (50%)
-- Curso v2: ~/projetos/mentor-especialista-curso → repo linnoff88-dev/mentor-especialista-curso (47fc080), Pages via Actions em https://linnoff88-dev.github.io/arckhe-/. Falta trilha5/index.html (subagente escrevendo); depois: novo push.
+- Curso v2: ~/projetos/mentor-especialista-curso → repo linnoff88-dev/mentor-especialista-curso (47fc080), Pages via Actions em https://linnoff88-dev.github.io/arckhe-mentor-especialista/arckhe-/. Falta trilha5/index.html (subagente escrevendo); depois: novo push.
 - learn.css do curso ganhou correções de celular (nav em 2ª linha com rolagem; code/font-mono/flex-1 quebram). Falta: h2 longo no 5-1 (432px).
 - Portal: outra sessêo publicando "ARCKHÉ Agent Runtime" (id 312) com Portal.tsx/courses.ts sujos. NêO misturar: vigia espera-portal.sh no scratchpad; meu curso entra com id = MAX+1 depois que ela commitar. Diff da outra sessêo salvo em scratchpad/portal-outra-sessao.diff.
 - v6: skill formato-curso-v6 só por invocaçêo do usuário (/formato-curso-v6); nêo replicar.

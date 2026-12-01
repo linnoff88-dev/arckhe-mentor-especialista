@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Expert Mentor](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Expert Mentor](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mentor-especialista/guia/en/)
 
 **A ready-made kit to turn an expert's method into a mentor inside Claude Code.**
 The mentor teaches by building together with you, reviews before delivering, and only says "it works" after running it.
@@ -11,7 +11,7 @@ The mentor teaches by building together with you, reviews before delivering, and
 
 ## 📖 User guide
 
-Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-mentor-especialista/guia/en/**
 
 ## Why it exists
 
@@ -35,7 +35,7 @@ The mentor fixes this with four pieces:
 Requirements: Python 3.10+, git, [Claude Code](https://claude.com/claude-code). Optional: `yt-dlp` (video subtitles) and a local transcriber.
 
 ```bash
-git clone https://github.com/linnoff88-dev/mentor-especialista.git
+git clone https://github.com/linnoff88-dev/arckhe-mentor-especialista.git
 cd mentor-especialista
 
 # 1. see the example working (fictional expert, 3 sources, 7 rules)
