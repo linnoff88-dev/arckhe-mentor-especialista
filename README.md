@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Mentor-Especialista](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mentor-especialista/guia/)
+[![Mentor-Especialista](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mentor-especialista/guia/index.html)
 
 **Kit pronto para transformar o método de um especialista num mentor dentro do Claude Code.**
 O mentor ensina construindo junto, revisa antes da entrega e só diz "funciona" depois de rodar.
@@ -131,4 +131,4 @@ python3 -m pytest -q tests     # → 81 passed
 
 ## Licença
 
-MIT. Feito pela comunidade [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-mentor-especialista).
+MIT. Feito pela comunidade [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-mentor-especialista/guia/index.html).
