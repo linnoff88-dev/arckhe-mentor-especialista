@@ -37,7 +37,7 @@ Piloto real do kit feito com um especialista de verdade (o Nei, acervo público 
 ## Restrições
 - só pela assinatura (sem API sem autorizaçêo)
 - acervo do piloto = conteúdo público do próprio Nei (lives YouTube @linnoff88-devx, guias https://linnoff88-dev.github.io/arckhe-mentor-especialista)
-- nêo mexer em: repos de outros projetos além de portal/ARCKHÉbuscas/ARCKHÉpro-mono via skill atualiza-portal
+- nêo mexer em: repos de outros projetos além de portal/ARCKHÉbuscas/ARCKHÉ AI-mono via skill atualiza-portal
 
 ## Portões humanos (parar e perguntar)
 - gasto de crédito / API / render pago
