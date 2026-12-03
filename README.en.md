@@ -131,4 +131,4 @@ python3 -m pytest -q tests     # → 81 passed
 
 ## License
 
-MIT. Made by the [ARCKHÉ AI](https://ARCKHÉ AI) community.
+MIT. Made by the [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) community.
