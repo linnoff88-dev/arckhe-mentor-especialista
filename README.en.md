@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Expert Mentor](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mentor-especialista/guia/en/)
+[![Expert Mentor](https://linnoff88-dev.github.io/arckhe-mentor-especialista/guia/)](https://linnoff88-dev.github.io/arckhe-mentor-especialista/guia/en/)
 
 **A ready-made kit to turn an expert's method into a mentor inside Claude Code.**
 The mentor teaches by building together with you, reviews before delivering, and only says "it works" after running it.
@@ -108,7 +108,7 @@ When the mentor writes code and tries to finish without running it, Claude Code 
 
 ## Real pilot
 
-The kit was validated with a real expert: Nei himself, with 22 public sources and 189k words. Result: **5 of 5** criteria and a score of 8 on "I recognize the person in the rules". The flaws it found became versions 1.2 and 1.3; the last one, the mentor running before predicting, was only solved by a mechanism (the prediction gate), not by instructions. The complete mentor is public at **[linnoff88-dev/mentor-nei](https://github.com/linnoff88-dev/mentor-nei)** (in Portuguese): archive, wiki, rules, diary and results.
+The kit was validated with a real expert: Nei himself, with 22 public sources and 189k words. Result: **5 of 5** criteria and a score of 8 on "I recognize the person in the rules". The flaws it found became versions 1.2 and 1.3; the last one, the mentor running before predicting, was only solved by a mechanism (the prediction gate), not by instructions. The complete mentor is public at **[linnoff88-dev/mentor-nei](https://github.com/linnoff88-dev/arckhe-mentor-nei)** (in Portuguese): archive, wiki, rules, diary and results.
 
 ## Test the kit itself
 
